@@ -146,7 +146,7 @@ export default function Success() {
                 'Tailor your CV for each job — mention keywords from the job description',
                 'Keep it to 1 page if you have less than 10 years of experience',
                 "Send as PDF, never Word (.docx) — formatting stays perfect",
-                'Follow up after 5–7 days if you haven't heard back',
+                "Follow up after 5–7 days if you haven't heard back",
               ].map((tip, i) => (
                 <div key={i} style={{ display: 'flex', gap: '8px', marginBottom: '10px', fontSize: '13px', color: '#475569' }}>
                   <span style={{ color: '#f59e0b', fontWeight: 700, flexShrink: 0 }}>{i + 1}.</span>
